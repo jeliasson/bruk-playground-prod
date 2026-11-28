@@ -6,5 +6,5 @@ RUN CGO_ENABLED=0 go build -ldflags="-s -w" -o /server .
 
 FROM scratch
 COPY --from=build /server /server
-EXPOSE 7890
+EXPOSE 7990
 ENTRYPOINT ["/server"]

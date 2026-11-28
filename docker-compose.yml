@@ -2,4 +2,4 @@ services:
   server:
     build: .
     ports:
-      - "7890:7890"
+      - "7990:7990"
